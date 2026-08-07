@@ -1,0 +1,60 @@
+
+================ TEXT ANALYSIS ================
+Original Text
+-------------
+Python is easy.
+Uppercase
+---------
+PYTHON IS EASY.
+Lowercase
+---------
+python is easy.
+Title Case
+----------
+Python Is Easy.
+Character Count : 15
+Word Count      : 3
+Sentence Count  : 1
+Starts With     : P
+Ends With       : .
+Digits          : 0
+Vowels          : 4
+Consonants      : 8
+Uppercase Count : 1
+Lowercase Count : 11
+Spaces          : 2
+Special Chars   : 1
+
+Reverse Text
+------------
+.ysae si nohtyP
+Palindrome
+----------
+No
+Trimmed Text
+------------
+Python is easy.
+Longest Word
+------------
+Python
+Shortest Word
+-------------
+is
+Estimated Reading Time
+----------------------
+0.01 minute(s)
+
+Character Frequency
+-------------------
+  ' ' : 2
+  '.' : 1
+  'P' : 1
+  'a' : 1
+  'e' : 1
+  'h' : 1
+  'i' : 1
+  'n' : 1
+  'o' : 1
+  's' : 2
+  't' : 1
+  'y' : 2
